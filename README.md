@@ -22,6 +22,3 @@ Frontend: https://github.com/HiDe201/chatbot-frontend
 Entry-level Software Engineer, Python Developer, or AI Applications Developer roles.
 
 
-
-- ⚡ Fun fact: ...
--->
